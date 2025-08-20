@@ -23,6 +23,20 @@ public class Homepage {
 	
 	@FindBy(linkText="Sign Out")
 	private WebElement signOutLink;
+	
+	@FindBy(linkText="Opportunities")
+	private WebElement opportunitiesLink;
+	
+	@FindBy(linkText="Leads")
+	private WebElement leadsLink;
+	
+	public WebElement getLeadsLink() {
+		return leadsLink;
+	}
+
+	public WebElement getOpportunitiesLink() {
+		return opportunitiesLink;
+	}
 
 	public WebElement getContactsLink() {
 		return contactsLink;
